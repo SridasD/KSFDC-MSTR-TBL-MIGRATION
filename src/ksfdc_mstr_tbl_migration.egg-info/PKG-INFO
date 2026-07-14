@@ -1,0 +1,39 @@
+Metadata-Version: 2.4
+Name: ksfdc-mstr-tbl-migration
+Version: 0.1.0
+Summary: Python package for the KSFDC MSTR TBL migration workspace
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: psycopg2-binary>=2.9
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"
+
+# KSFDC MSTR TBL MIGRATION
+
+Minimal Python package scaffold for the migration workspace.
+
+The migration implementation lives in `src/ksfdc_mstr_tbl_migration/migrate_geography.py`, and a thin top-level wrapper is available as `migrate_geography.py` for direct execution.
+
+## Setup
+
+Install the package in editable mode:
+
+```bash
+python -m pip install -e .[dev]
+```
+
+## Run
+
+```bash
+ksfdc-migration
+```
+
+```bash
+python migrate_geography.py --dry-run
+```
+
+## Test
+
+```bash
+pytest
+```

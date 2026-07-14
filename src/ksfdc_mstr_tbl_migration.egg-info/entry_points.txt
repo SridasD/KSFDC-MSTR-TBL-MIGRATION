@@ -1,0 +1,2 @@
+[console_scripts]
+ksfdc-migration = ksfdc_mstr_tbl_migration.migrate_geography:main

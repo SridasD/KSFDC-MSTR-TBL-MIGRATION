@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/ksfdc_mstr_tbl_migration/__init__.py
+src/ksfdc_mstr_tbl_migration/cli.py
+src/ksfdc_mstr_tbl_migration/migrate_geography.py
+src/ksfdc_mstr_tbl_migration.egg-info/PKG-INFO
+src/ksfdc_mstr_tbl_migration.egg-info/SOURCES.txt
+src/ksfdc_mstr_tbl_migration.egg-info/dependency_links.txt
+src/ksfdc_mstr_tbl_migration.egg-info/entry_points.txt
+src/ksfdc_mstr_tbl_migration.egg-info/requires.txt
+src/ksfdc_mstr_tbl_migration.egg-info/top_level.txt
+tests/test_cli.py
+tests/test_migrate_geography.py
